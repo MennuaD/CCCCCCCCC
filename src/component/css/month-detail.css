@@ -1,0 +1,42 @@
+*{
+  font-family: "Century Gothin", Arial, Helvetica, sans-serif
+}
+
+div.month-detail caption{
+    font-size: 125%;
+    font-weight: bolder;
+    padding-bottom: .1in;
+    text-align: left;
+}
+
+div.month-detail{
+    width: 2.3in;
+    height: 2.6in;
+    -border: dashed 1px black;
+    text-align: center;
+    font-size: 10pt;
+    display: inline-block;
+    margin-left: 6px;
+    margin-bottom: 6px;
+    padding-left: 0.08in;
+    padding-top: .1in;
+}
+
+div.month-detail td{
+    width: .29in;
+    height: .29in;
+}
+
+#full-year-detail{
+    width: 9.90in;
+}
+
+thead tr td{
+    border-bottom: 1px solid black;
+    border-top: 1px solid black;
+    background-color: silver;
+    font-weight: bolder;
+}
+table{
+    border-collapse: collapse;
+}

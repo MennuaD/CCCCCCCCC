@@ -1,0 +1,30 @@
+*{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+div.month{
+  width: 2in;
+    height: 1in;
+    border: solid 1px black;
+    text-align: center;
+    font-size: 30pt;
+    display: inline-block;
+    margin-left: 6px;
+    margin-bottom: 6px;
+    padding-top: 50px;
+}
+
+div.month sup,
+div.month sub{
+    font-size: 12pt;
+}
+
+#fullYear{
+  background-color: silver;
+  width: 6.50in;
+}
+
+#fullYear h1{
+  text-align: center;
+  font-size: 30pt;
+}
