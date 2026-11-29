@@ -1,5 +1,5 @@
-import Header from "./Header";
-import SmallMonth from "./SmallMonth";
+import Header from "./Header.jsx";
+import SmallMonth from "./SmallMonth.jsx";
 import "./Fullyear.css";
 import { useState } from "react";
 
