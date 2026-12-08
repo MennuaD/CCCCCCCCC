@@ -99,7 +99,7 @@ function generateMonthData(year, monthIndex) {
   let addMore = new Array(42 - startFill.length);
   let allDays = [...startFill, ...addMore];
 
-  let results = { monthData, allDays };
+  let results = { monthData, allDays, year: orginalDate.getFullYear()};
 
   return results;
 }
@@ -151,4 +151,16 @@ function generateMonthDataOri(year, monthIndex){
   let addMore = new Array(42 - startFill.length);
   let totalCalendar = [...startFill, ...addMore];
   return totalCalendar;
+}
+
+function getNextMonth(config = {}){
+  const year = config.year || new Date().getFullYear();
+  console.log(year);
+  const month = config.month == 0 ? 0 : config.month || new Date().getMonth();
+  const $results = generateMonthData(year, month);
+  console.log($results);
+  $results.date = new Date(year, month);
+  $results.monthData = $results.monthData || getMonthData()[$results.date.getMonth()];
+  console.log($results);
+  return $results;
 }

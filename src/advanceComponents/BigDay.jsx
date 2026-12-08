@@ -6,11 +6,16 @@ export default function BigDay({
     isSpecialDay = false,
     isWeekend = false,
     isToday = false,
-    isHoliday = false }) {
+    isHoliday = false,
+    isEmpty = false, }) {
+
+    if(isEmpty){
+        return <div className="cell empty"></div>;
+    }
 
     let className = "cell ";
     className = isWeekend ? className + "weekend" : className;
-    className = isToday ? className + "today" : className;
+    className = isToday ? className + " big-today" : className;
     let className2 = "tag ";
     className2 = isHoliday ? className2 + " t-holiday" : className2 + "t-other";
 

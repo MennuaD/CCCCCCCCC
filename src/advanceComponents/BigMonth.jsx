@@ -1,23 +1,32 @@
-import React from "react";
+import React, { useState } from "react";
 import "./BigMonth.css";
 import Navigate from "./Navigate.jsx";
 import Leaves from "./Leaves.jsx";
 import BigDay from "./BigDay.jsx";
 
-export default function BigMonth() {
+export default function BigMonth({
+    year = new Date().getFullYear(),
+    monthIndex = new Date().getMonth(),
+}) {
+    const [$month, set$month] = useState(monthIndex);
 
-    function increment() {
+    function increment($pInput) {
+        set$month((a) => a + $pInput);
         console.log({ date: new Date() });
     }
+
+    const monthInfo = getNextMonth({ month: $month });
+    console.log(monthInfo);
+    const monthName = monthInfo.monthData.longName;
 
     return (
         <div className="wrap">
             <header>
                 <div>
-                    <div className="eyebrow">Monthly Calendar | Developer: Davis, Mennua Netri Herta</div>
+                    <div className="eyebrow">Monthly Calendar | Developer: Davis, Mennua Netri Herta  Month Index: {$month}</div>
                     <h1>
                         <Navigate fill="black" $onClick={increment} data={-1} />
-                        November <span>2026</span>
+                        {monthName} <span>{monthInfo.year}</span>
                         <Navigate fill="black" $onClick={increment} data={1} />
                     </h1>
                 </div>
