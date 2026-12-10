@@ -155,12 +155,15 @@ function generateMonthDataOri(year, monthIndex){
 
 function getNextMonth(config = {}){
   const year = config.year || new Date().getFullYear();
-  console.log(year);
   const month = config.month == 0 ? 0 : config.month || new Date().getMonth();
   const $results = generateMonthData(year, month);
-  console.log($results);
+  $results.today = getStringDate(new Date());
+
   $results.date = new Date(year, month);
   $results.monthData = $results.monthData || getMonthData()[$results.date.getMonth()];
-  console.log($results);
+  let today = $results.allDays.filter( e => e !== undefined).find( e => $results.today == e.date );
+  if(today){
+    today.isToday = true;
+  }
   return $results;
 }

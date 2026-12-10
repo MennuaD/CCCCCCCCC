@@ -1,0 +1,77 @@
+Create 2 files
+* MonthMenu.css
+* MontMenu.jsx
+
+Grade Rules (All assigment must be done by the 2026.12.21 10:00 AM)
+* 1st 5 student will qualify for a grade between 0% - 100%
+* 2nd 5 student will qualify for a grade between 0% - 94.99%
+* 3rd group 0% - 89.999%
+
+MontMenu.jsx
+<section id="month-menu">
+    <div class=" " data-month="0">January</div>
+    <div class=" " data-month="1">February</div>
+    <div class=" " data-month="2">March</div>
+    <div class=" " data-month="3">April</div>
+    <div class=" " data-month="4">May</div>
+    <div class=" " data-month="5">June</div>
+    <div class=" " data-month="6">July</div>
+    <div class=" " data-month="7">August</div>
+    <div class=" " data-month="8">September</div>
+    <div class=" " data-month="9">October</div>
+    <div class=" " data-month="10">November</div>
+    <div class=" " data-month="11">December</div>
+</section>
+
+* MonthMenu.css
+
+#month-menu {
+width: 7.25in;
+}
+
+#month-menu div {
+display: inline-block;
+width: 1in;
+font-size: 80%;
+border: solid 1px var(--rust);
+text-align: center;
+margin-right: 6px;
+padding: 3px;
+margin-bottom: 6px;
+font-weight: bolder;
+color: var(--rust);
+}
+
+#mode {
+font-weight: bolder;
+font-size: 90%;
+}
+
+#mode>input {
+width: 0.35in;
+
+}
+
+.-selected {
+color: var(--bg) !important;
+font-weight: bolder !important;
+background-color: var(--rust);
+}
+
+#month-menu>div.month-number,
+#month-menu>.number-selected {
+color: var(--rust);
+-border: solid 1px black;
+height: 35px;
+width: 35px;
+background-color: var(--bg);
+border-radius: 50%;
+display: inline-grid;
+place-items: center;
+}
+
+#month-menu>.number-selected {
+color: var(--bg) !important;
+font-weight: bolder !important;
+background-color: var(--rust) !important;
+}

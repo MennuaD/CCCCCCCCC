@@ -168,7 +168,7 @@ h1 span {
 }
 
 .weekend .num {
-  color: var(--rust);
+  color: var(--rust) !important;
 }
 
 .big-today {
